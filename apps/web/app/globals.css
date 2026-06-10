@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --paper: 41 37 31; /* 温かみのあるダークブラウン */
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: #f5efe6;
+  font-family:
+    "Hiragino Kaku Gothic ProN", "Hiragino Sans", system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+}
